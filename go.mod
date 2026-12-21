@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/Nerzal/gocloak/v13 v13.9.0
-	github.com/SENERGY-Platform/cost-calculator v0.1.2
+	github.com/SENERGY-Platform/cost-calculator v0.1.3
 	github.com/SENERGY-Platform/gin-middleware v0.14.5
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
 	github.com/gin-contrib/requestid v1.0.10
